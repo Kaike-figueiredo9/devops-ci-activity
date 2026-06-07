@@ -14,10 +14,6 @@ jobs:
     - name: Checkout do código
       uses: actions/checkout@v3
 
-    - name: Instalar dependências
-      run: |
-        pip3 install pytest --break-system-packages
-
     - name: Executar testes com pytest
       run: |
-        pytest test_calculadora.py -v --tb=short
+        /usr/bin/python3 -m pytest test_calculadora.py -v --tb=short
